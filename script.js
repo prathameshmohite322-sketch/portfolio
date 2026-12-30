@@ -63,6 +63,10 @@ const tests = [
     const href = $("linkedin")?.getAttribute("href") || "";
     assert(href === "https://www.linkedin.com/in/prathamesh-mohite-1a9749242", `Expected the LinkedIn profile, received "${href}"`);
   }],
+  ["resume PDF is downloadable", () => {
+    const link = $("resume");
+    assert(link && link.getAttribute("href")?.endsWith(".pdf") && link.hasAttribute("download"), "Resume download link missing");
+  }],
   ["test report has four suites", () =>
     assert(document.querySelectorAll("[data-suite]").length === 4, "Expected 4 suites in the test report")],
   ["skills coverage matrix is populated", () =>
@@ -560,6 +564,7 @@ const commands = [
   { name: "open-bug-lab", hint: "Jump to the 3-bug checkout arcade", run: () => $("break").scrollIntoView() },
   { name: "copy-email", hint: "Copy prathameshmohite322@gmail.com", run: () => $("copy").click() },
   { name: "open-linkedin", hint: "Open LinkedIn profile in a new tab", run: () => window.open($("linkedin").href, "_blank", "noopener") },
+  { name: "download-resume", hint: "Download Prathamesh-Mohite-Resume.pdf", run: () => $("resume").click() },
 ];
 function renderCommands(q = "") {
   const term = q.trim().toLowerCase();
