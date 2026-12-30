@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prathamesh Mohite | QA Automation Engineer</title>
+  <meta name="description" content="QA Automation Engineer in Pune working with Playwright, Selenium WebDriver, Appium, Rest Assured and SQL. This portfolio runs its own tests.">
+  <meta property="og:title" content="Prathamesh Mohite | QA Automation Engineer">
+  <meta property="og:description" content="A portfolio styled like a QA command center. Run the tests, inject faults, and hunt bugs.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar wrap">
+    <a class="logo" href="#main" aria-label="Prathamesh Mohite — back to top">
+      <span class="logo-mark" aria-hidden="true">PM</span>
+      <span>Prathamesh Mohite</span>
+    </a>
+    <p class="header-status" aria-label="Portfolio regression suite status: passing">
+      <span class="live-dot" aria-hidden="true"></span> regression: passing
+    </p>
+    <nav aria-label="Main">
+      <a href="#report">Test report</a>
+      <a href="#break">Bug lab</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <button id="xray-toggle" class="tool-btn" type="button" aria-pressed="false" title="Inspect Playwright locators on this page">⌖ X-Ray</button>
+      <button id="cmd-toggle" class="tool-btn" type="button" aria-label="Open QA command palette">⌘K</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ QA COMMAND CENTER ============ -->
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">// <span id="typed-role">QA automation engineer — Pune, India</span><span class="type-caret" aria-hidden="true"></span></p>
+        <h1 id="hero-title">I break software before your users do.
+          <span class="experience"><span id="experience">2 years 5 months</span> of QA experience</span>
+        </h1>
+        <p class="lead">I'm Prathamesh. I test web apps, mobile apps and APIs — and I build the automation that keeps them honest.</p>
+        <p class="sub">Most portfolios show screenshots. This one executes. Run the suite, sabotage it, then try to break a checkout like a tester would.</p>
+        <ul class="stack-chips" aria-label="Core tools">
+          <li>Playwright</li><li>Selenium WebDriver</li><li>Appium</li><li>Rest Assured</li><li>Jenkins</li>
+        </ul>
+        <div class="actions">
+          <button id="run" class="primary" type="button">▶ Run tests</button>
+          <button id="sabotage" class="ghost" type="button" aria-pressed="false">Plant a bug</button>
+          <a class="button-link" href="#report">Open test report ↓</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>WEB</strong><span>Playwright · Selenium · Katalon</span></li>
+          <li><strong>MOBILE</strong><span>Appium · Android · iOS</span></li>
+          <li><strong>API + DATA</strong><span>Rest Assured · Postman · SQL</span></li>
+        </ul>
+      </div>
+
+      <div class="runner" aria-label="Self-testing terminal">
+        <div class="runner-head">
+          <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="runner-file">portfolio.spec.ts</span>
+          <span id="summary" role="status">Ready</span>
+        </div>
+        <div class="runner-meta" aria-hidden="true">
+          <span>browser: yours</span><span>workers: 1</span><span>retries: 0</span><span>trace: on</span><span>duration: <b id="duration">—</b></span>
+        </div>
+        <div class="progress" aria-hidden="true"><i id="progress"></i></div>
+        <ol id="results"></ol>
+        <p class="runner-note">Real checks, running in your browser against this page.<span class="cursor" aria-hidden="true"></span></p>
+      </div>
+    </section>
+
+    <section class="pipeline-wrap wrap" aria-labelledby="pipeline-title">
+      <div class="pipeline-head">
+        <h2 id="pipeline-title" class="pipeline-title">CI pipeline</h2>
+        <span id="pipeline-status" role="status">idle — press “Run tests”</span>
+      </div>
+      <ol class="pipeline">
+        <li class="stage" data-stage><span class="stage-num">01</span><span class="stage-name">Source</span><small>Git</small></li>
+        <li class="stage" data-stage><span class="stage-num">02</span><span class="stage-name">Build</span><small>Maven</small></li>
+        <li class="stage" data-stage><span class="stage-num">03</span><span class="stage-name">Web</span><small>Playwright</small></li>
+        <li class="stage" data-stage><span class="stage-num">04</span><span class="stage-name">API</span><small>Rest Assured</small></li>
+        <li class="stage" data-stage><span class="stage-num">05</span><span class="stage-name">Data</span><small>SQL</small></li>
+        <li class="stage" data-stage><span class="stage-num">06</span><span class="stage-name">Report</span><small>Jenkins</small></li>
+      </ol>
+    </section>
+
+    <!-- ============ INTERACTIVE TEST REPORT ============ -->
+    <section id="report" class="report-section" aria-labelledby="report-title">
+      <div class="wrap">
+        <p class="eyebrow eyebrow-cyan">// executable test report</p>
+        <h2 id="report-title">One portfolio. Four suites. Zero mercy.</h2>
+        <p class="section-intro">Pick a suite, run it clean, then inject a fault and watch the assertions fail. Log the defect like you would in JIRA — this is exactly how I work, miniaturised.</p>
+        <p class="sim-note">Browser simulator — no real backend is touched.</p>
+
+        <div class="report-grid">
+          <div class="suite-tree" role="group" aria-label="Test suites">
+            <button class="suite-btn is-current" type="button" data-suite="web" aria-pressed="true">
+              <span class="suite-file">checkout.spec.ts</span>
+              <span class="suite-name">Web Checkout</span>
+              <span class="suite-state" id="status-web">not run</span>
+            </button>
+            <button class="suite-btn" type="button" data-suite="api" aria-pressed="false">
+              <span class="suite-file">users.api.spec.ts</span>
+              <span class="suite-name">REST API</span>
+              <span class="suite-state" id="status-api">not run</span>
+            </button>
+            <button class="suite-btn" type="button" data-suite="sql" aria-pressed="false">
+              <span class="suite-file">orders.sql.spec.ts</span>
+              <span class="suite-name">SQL Validation</span>
+              <span class="suite-state" id="status-sql">not run</span>
+            </button>
+            <button class="suite-btn" type="button" data-suite="mobile" aria-pressed="false">
+              <span class="suite-file">login.e2e.spec.ts</span>
+              <span class="suite-name">Mobile Login</span>
+              <span class="suite-state" id="status-mobile">not run</span>
+            </button>
+            <div class="tree-foot" aria-hidden="true">$ tree specs/<br>└── 4 suites · 15 assertions</div>
+          </div>
+
+          <div class="suite-panel">
+            <div class="suite-panel-head">
+              <div>
+                <h3 id="suite-title">Web Checkout</h3>
+                <p id="suite-desc" class="suite-desc"></p>
+              </div>
+              <span id="suite-status" class="suite-status">idle</span>
+            </div>
+            <div id="suite-stage" class="suite-stage"></div>
+            <ol id="suite-steps" class="suite-steps"></ol>
+            <ul id="suite-assertions" class="suite-assertions"></ul>
+            <div class="suite-actions">
+              <button id="suite-run" class="primary" type="button">Run suite</button>
+              <button id="suite-fault" class="ghost" type="button" aria-pressed="false">Inject fault</button>
+              <button id="suite-log" class="log-btn" type="button" hidden>Log defect in JIRA-style log</button>
+            </div>
+            <p id="suite-message" role="status" class="suite-message">Press “Run suite” to execute.</p>
+          </div>
+
+          <aside class="defect-panel" aria-labelledby="defect-title">
+            <h3 id="defect-title">Defect log</h3>
+            <p><strong id="defect-score" role="status">0 defects logged</strong></p>
+            <ul id="defect-log" class="defect-log">
+              <li class="empty-log" id="empty-log">No defects yet. Inject a fault, run the suite, then log what broke.</li>
+            </ul>
+            <p id="defect-badge" class="defect-badge" role="status"></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BUG HUNT ARCADE ============ -->
+    <section id="break" class="break" aria-labelledby="break-title">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow eyebrow-dark">// bug hunt lab — arcade mode</p>
+          <h2 id="break-title">Your turn: find 3 bugs</h2>
+          <p>This checkout shipped without a tester. It has three planted defects. Use it the way an awkward customer would.</p>
+          <p><strong id="found" role="status">0 of 3 found</strong></p>
+          <div class="bug-progress" aria-hidden="true"><i id="bug-progress"></i></div>
+          <ul id="bugs" class="bugs"></ul>
+          <button id="hint" class="arcade-btn" type="button">Give me a hint</button>
+          <p id="hint-text" role="status"></p>
+        </div>
+        <div class="shop">
+          <p class="shop-tag">DEFECTIVE BUILD v0.9 — DO NOT SHIP</p>
+          <h3>Wireless mouse</h3>
+          <p>₹500 each. Only 5 in stock.</p>
+          <div class="qty">
+            <button id="minus" type="button" aria-label="Decrease quantity">−</button>
+            <output id="qty" aria-label="Quantity">1</output>
+            <button id="plus" type="button" aria-label="Increase quantity">+</button>
+          </div>
+          <form id="coupon-form">
+            <label for="coupon">Coupon code (one per order)</label>
+            <div class="coupon"><input id="coupon" value="SAVE10" autocomplete="off"><button type="submit">Apply</button></div>
+          </form>
+          <p id="coupon-msg" role="status"></p>
+          <p class="total"><span>Total</span><output id="total">₹500</output></p>
+          <button id="reset" type="button">Reset cart</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK TIMELINE ============ -->
+    <section id="work" class="light-section" aria-labelledby="work-title">
+      <div class="wrap">
+        <p class="eyebrow eyebrow-blue">// execution timeline</p>
+        <h2 id="work-title">Where I've tested</h2>
+        <div class="timeline">
+          <article class="job-card">
+            <span class="job-node" aria-hidden="true"></span>
+            <p class="job-date">Jul 2026 — Present · Pune</p>
+            <h3>Salt Technologies</h3>
+            <p class="job-role">Associate Software Tester</p>
+            <ul class="checks">
+              <li>Automate critical business workflows and regression runs with Playwright and JavaScript, reducing manual regression effort.</li>
+              <li>Validate REST APIs in Postman: status codes, payloads, headers, authentication and business logic.</li>
+              <li>Check data integrity behind the interface with SQL.</li>
+              <li>Track defects in JIRA from reproduction to closure, working on root causes with developers and analysts.</li>
+            </ul>
+            <ul class="tags" aria-label="Tools used at Salt Technologies"><li>Playwright</li><li>JavaScript</li><li>Postman</li><li>SQL</li><li>JIRA</li></ul>
+          </article>
+
+          <article class="job-card">
+            <span class="job-node" aria-hidden="true"></span>
+            <p class="job-date">Aug 2024 — Jun 2026 · Mumbai</p>
+            <h3>QualityKiosk Technologies</h3>
+            <p class="job-role">Automation Engineer</p>
+            <ul class="checks">
+              <li>Built and maintained web and mobile automation frameworks with Selenium WebDriver, Appium, Playwright and Java.</li>
+              <li>Designed reusable TestNG scripts on the Page Object Model, cutting script duplication.</li>
+              <li>Developed Rest Assured suites covering GET, POST, PUT and DELETE.</li>
+              <li>Connected test suites to Jenkins pipelines for continuous testing and faster release validation.</li>
+            </ul>
+            <ul class="tags" aria-label="Tools used at QualityKiosk Technologies"><li>Selenium</li><li>Appium</li><li>Java</li><li>TestNG</li><li>Rest Assured</li><li>Jenkins</li><li>Maven</li><li>Git</li></ul>
+          </article>
+        </div>
+        <p class="edu"><span class="edu-badge">EDU</span><strong>B.Tech, Computer Science Engineering — 2024</strong><br>Dr. Babasaheb Ambedkar Technological University (DBATU)</p>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS COVERAGE MATRIX ============ -->
+    <section id="skills" class="light-section skills-section" aria-labelledby="skills-title">
+      <div class="wrap">
+        <p class="eyebrow eyebrow-blue">// coverage matrix</p>
+        <h2 id="skills-title">Coverage, not just keywords.</h2>
+        <p class="section-intro-dark">Filter by layer. Every card below is a layer I have actually shipped testing in — the same split I use when planning a release.</p>
+        <div class="filters" role="group" aria-label="Filter skills by layer">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All layers</button>
+          <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web &amp; mobile</button>
+          <button class="filter-btn" type="button" data-filter="api" aria-pressed="false">API &amp; data</button>
+          <button class="filter-btn" type="button" data-filter="delivery" aria-pressed="false">Delivery &amp; process</button>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card" data-groups="web">
+            <p class="skill-code">WEB-01 <span class="covered">● covered</span></p>
+            <h3>Web UI automation</h3>
+            <p>Playwright, Selenium WebDriver, Katalon Studio. Cross-browser, accessibility, functional, regression, smoke, sanity and end-to-end testing.</p>
+          </article>
+          <article class="skill-card" data-groups="web">
+            <p class="skill-code">MOB-01 <span class="covered">● covered</span></p>
+            <h3>Mobile testing</h3>
+            <p>Appium on Android and iOS, cross-platform validation across devices, operating systems and environments.</p>
+          </article>
+          <article class="skill-card" data-groups="api">
+            <p class="skill-code">API-01 <span class="covered">● covered</span></p>
+            <h3>API testing</h3>
+            <p>Rest Assured and Postman: REST endpoints, JSON payloads, HTTP methods, status codes, headers and authentication.</p>
+          </article>
+          <article class="skill-card" data-groups="api">
+            <p class="skill-code">SQL-01 <span class="covered">● covered</span></p>
+            <h3>Database validation</h3>
+            <p>SQL queries for backend validation, data integrity, consistency and transaction checks behind the UI.</p>
+          </article>
+          <article class="skill-card" data-groups="web api delivery">
+            <p class="skill-code">FW-01 <span class="covered">● covered</span></p>
+            <h3>Frameworks &amp; code</h3>
+            <p>Java and JavaScript with TestNG. Page Object Model, data-driven and hybrid frameworks built to stay maintainable.</p>
+          </article>
+          <article class="skill-card" data-groups="delivery">
+            <p class="skill-code">CI-01 <span class="covered">● covered</span></p>
+            <h3>CI/CD pipelines</h3>
+            <p>Jenkins continuous testing, Maven builds and Git collaboration for faster, safer release validation.</p>
+          </article>
+          <article class="skill-card" data-groups="delivery">
+            <p class="skill-code">DEF-01 <span class="covered">● covered</span></p>
+            <h3>Defect management</h3>
+            <p>JIRA defect lifecycle: reporting, reproduction, severity and priority, retesting, closure and defect triage.</p>
+          </article>
+          <article class="skill-card" data-groups="delivery">
+            <p class="skill-code">AGL-01 <span class="covered">● covered</span></p>
+            <h3>Agile delivery</h3>
+            <p>SDLC and STLC in Agile/Scrum: sprint planning, stand-ups, reviews, retrospectives, UAT, SIT and release validation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <p class="eyebrow eyebrow-cyan">// release notes: hiring</p>
+        <h2 id="contact-title">Ship quality software with me.</h2>
+        <div class="contact-terminal">
+          <p><span class="prompt">$</span> ./contact.sh --role qa-automation-engineer</p>
+          <p><span class="prompt">$</span> ./contact.sh --send-email</p>
+          <p><a id="email" class="email" href="mailto:prathameshmohite322@gmail.com">prathameshmohite322@gmail.com</a></p>
+          <p><span class="prompt">$</span> Mobile: <a id="phone" class="phone-link" href="tel:+917387367507">+91 73873 67507</a></p>
+          <div class="contact-actions">
+            <button id="copy" class="primary" type="button">Copy email</button>
+            <a class="button-link" href="mailto:prathameshmohite322@gmail.com">Send email</a>
+            <a id="linkedin" class="button-link" href="https://www.linkedin.com/in/prathamesh-mohite-1a9749242" target="_blank" rel="noopener noreferrer">LinkedIn profile ↗</a>
+            <span id="copied" role="status"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>Prathamesh Mohite · QA Automation Engineer · Pune, India</p>
+    <p>© <span id="year">2026</span> · Built as one self-testing page — HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <!-- Playwright X-Ray floating tooltip -->
+  <div id="xray-tip" class="xray-tip" hidden aria-hidden="true"></div>
+
+  <!-- QA Command Palette -->
+  <div id="cmd-backdrop" class="cmd-backdrop" hidden>
+    <div class="cmd-dialog" role="dialog" aria-modal="true" aria-labelledby="cmd-label">
+      <div class="cmd-head">
+        <span class="prompt">$</span>
+        <input id="cmd-input" type="text" placeholder="Type a QA command… (e.g. run, xray, bug, linkedin)" autocomplete="off" aria-labelledby="cmd-label">
+        <span id="cmd-label" class="sr-only">QA command palette</span>
+        <button id="cmd-close" class="cmd-esc" type="button" aria-label="Close command palette">ESC</button>
+      </div>
+      <ul id="cmd-list" class="cmd-list" role="listbox"></ul>
+    </div>
+  </div>
+
+  <!-- Achievement toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
