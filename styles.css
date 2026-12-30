@@ -40,6 +40,8 @@ nav a:hover { color: var(--green); text-decoration: underline; }
 
 .hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(2.5rem, 6vw, 5rem); align-items: center; padding-block: clamp(2.5rem, 6vw, 5rem) clamp(4rem, 9vw, 7rem); }
 .lead { font-size: 1.2rem; margin-bottom: 1.75rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: .65rem; align-items: center; }
+.icon-eye { width: 18px; height: 18px; margin-right: .45rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .frame { position: relative; margin: 0 0 0 14px; }
 .frame::before { content: ""; position: absolute; inset: -14px 14px 14px -14px; background: var(--green); border-radius: 6px; }
 .runner { position: relative; background: #fff; border: 1.5px solid var(--ink); border-radius: 6px; padding: 1.4rem; }
