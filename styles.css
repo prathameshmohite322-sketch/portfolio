@@ -67,6 +67,7 @@ nav a:hover { color: var(--green); text-decoration: underline; }
 .lilac { background: var(--lilac); }
 .sky { background: var(--sky); }
 .butter { background: var(--butter); }
+.peach { background: #fde3d3; }
 .more { align-self: flex-start; min-height: 44px; padding: 0; border: 0; background: none; color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
 .more::after { content: ""; position: absolute; inset: 0; }
 .more span { display: inline-block; transition: transform .2s; }
@@ -97,6 +98,14 @@ nav a:hover { color: var(--green); text-decoration: underline; }
 .bubble.reply { justify-self: end; border-radius: 16px 16px 3px; background: var(--ink); color: #fff; }
 .bubble.row { border-radius: 16px; background: var(--green); color: #fff; }
 .pipeline { margin-right: -2.25rem; padding-bottom: 1.25rem; }
+.notes { padding-bottom: 2.25rem; }
+.checklist { list-style: none; margin: 0; padding: 0; display: grid; gap: .7rem; }
+.checklist li { display: flex; align-items: center; gap: .7rem; padding: .7rem 1rem; border-radius: 10px; background: #fff; font-weight: 500; }
+.checklist li::before { content: ""; width: 20px; height: 20px; flex: none; border: 2px solid var(--muted); border-radius: 50%; }
+.checklist li.done { color: var(--muted); }
+.checklist li.done::before { border-color: var(--green); background: var(--green); box-shadow: inset 0 0 0 3px #fff; }
+.checklist li.active { outline: 2px solid var(--ink); }
+.checklist li.active::before { border-color: var(--ink); background: var(--ink); }
 .pipeline svg { display: block; width: 100%; }
 .track { fill: none; stroke: var(--ink); stroke-width: 5; }
 .stops circle { fill: var(--green); stroke: var(--butter); stroke-width: 5; }

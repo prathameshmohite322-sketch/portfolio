@@ -93,6 +93,20 @@
           </div>
         </article>
 
+        <article class="card peach">
+          <h3>Manual testing</h3>
+          <p>Hands-on exploratory and functional testing — test cases, edge cases, and defect hunting.</p>
+          <button class="more" type="button" data-open="d-manual" aria-label="Read more about manual testing">Read more <span aria-hidden="true">→</span></button>
+          <div class="art notes" aria-hidden="true">
+            <ol class="checklist">
+              <li class="done">Explore the flow</li>
+              <li class="done">Write test cases</li>
+              <li class="active">Hunt edge cases</li>
+              <li>Report defects in JIRA</li>
+            </ol>
+          </div>
+        </article>
+
         <article class="card butter">
           <h3>Continuous testing</h3>
           <p>Test suites wired into Jenkins, so every build answers one question: can we release?</p>
@@ -119,7 +133,7 @@
         </dl>
         <h3>Tools I use</h3>
         <ul class="tools">
-          <li>Playwright</li><li>Selenium WebDriver</li><li>Appium</li><li>Katalon Studio</li><li>Rest Assured</li><li>Postman</li><li>Java</li><li>JavaScript</li><li>TestNG</li><li>SQL</li><li>Jenkins</li><li>Maven</li><li>Git</li><li>JIRA</li>
+          <li>Playwright</li><li>Selenium WebDriver</li><li>Appium</li><li>Katalon Studio</li><li>Rest Assured</li><li>Postman</li><li>Java</li><li>JavaScript</li><li>TestNG</li><li>SQL</li><li>Jenkins</li><li>Maven</li><li>Git</li><li>JIRA</li><li>Manual testing</li>
         </ul>
       </div>
     </section>
@@ -193,6 +207,17 @@
       <li>Developed Rest Assured suites covering GET, POST, PUT and DELETE.</li>
       <li>Validate status codes, payloads, headers, authentication and business rules in Postman.</li>
       <li>Run SQL queries to confirm data integrity and consistency behind the interface.</li>
+    </ul>
+    <form method="dialog"><button class="button">Close</button></form>
+  </dialog>
+  <dialog id="d-manual" aria-labelledby="t-manual">
+    <h2 id="t-manual">Manual testing</h2>
+    <p>Salt Technologies and QualityKiosk Technologies</p>
+    <ul>
+      <li>Design and execute manual test cases from requirements, user stories and acceptance criteria.</li>
+      <li>Perform functional, regression, smoke, sanity, integration, system, UAT and SIT testing by hand.</li>
+      <li>Exploratory testing on web and mobile apps to surface edge cases automation tends to miss.</li>
+      <li>Report, track and retest defects in JIRA through the full defect lifecycle.</li>
     </ul>
     <form method="dialog"><button class="button">Close</button></form>
   </dialog>
