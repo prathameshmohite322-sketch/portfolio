@@ -8,6 +8,7 @@
   --lilac: #e4def7;
   --sky: #d9e9fb;
   --butter: #fbeeb8;
+  --mono: "Bricolage Grotesque", monospace;
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -68,6 +69,7 @@ nav a:hover { color: var(--green); text-decoration: underline; }
 .sky { background: var(--sky); }
 .butter { background: var(--butter); }
 .peach { background: #fde3d3; }
+.rose { background: #f9d8d2; }
 .more { align-self: flex-start; min-height: 44px; padding: 0; border: 0; background: none; color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
 .more::after { content: ""; position: absolute; inset: 0; }
 .more span { display: inline-block; transition: transform .2s; }
@@ -106,6 +108,14 @@ nav a:hover { color: var(--green); text-decoration: underline; }
 .checklist li.done::before { border-color: var(--green); background: var(--green); box-shadow: inset 0 0 0 3px #fff; }
 .checklist li.active { outline: 2px solid var(--ink); }
 .checklist li.active::before { border-color: var(--ink); background: var(--ink); }
+.tickets { display: grid; gap: .7rem; padding-bottom: 2.25rem; }
+.ticket { display: flex; align-items: center; gap: .8rem; padding: .7rem 1rem; border-radius: 10px; background: #fff; font-weight: 500; }
+.ticket strong { font-family: var(--mono); font-size: .92rem; }
+.ticket span:last-child { margin-left: auto; color: var(--muted); }
+.sev { padding: .12rem .6rem; border-radius: 999px; font-size: .8rem; font-weight: 700; }
+.sev.high { background: #fbd5cf; color: var(--red); }
+.sev.med { background: var(--butter); color: #7a5b00; }
+.sev.low { background: var(--mint); color: var(--green); }
 .pipeline svg { display: block; width: 100%; }
 .track { fill: none; stroke: var(--ink); stroke-width: 5; }
 .stops circle { fill: var(--green); stroke: var(--butter); stroke-width: 5; }

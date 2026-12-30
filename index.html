@@ -115,6 +115,17 @@
             <svg viewBox="0 0 400 210"><path class="track" d="M40 60H190Q230 60 230 100V110Q230 150 270 150H400"/><g class="stops"><circle cx="50" cy="60" r="22"/><circle cx="160" cy="60" r="22"/><circle cx="230" cy="105" r="22"/><circle cx="320" cy="150" r="22"/></g><g class="ticks"><path d="M41 60l6 6 12-12"/><path d="M151 60l6 6 12-12"/><path d="M221 105l6 6 12-12"/><path d="M311 150l6 6 12-12"/></g><g class="names"><text x="50" y="104">Git</text><text x="160" y="104">Maven</text><text x="264" y="98">Tests</text><text x="320" y="194">Jenkins</text></g></svg>
           </div>
         </article>
+
+        <article class="card rose">
+          <h3>Defect management</h3>
+          <p>Clear bug reports and calm follow-through, from first reproduction to verified fix.</p>
+          <button class="more" type="button" data-open="d-defect" aria-label="Read more about defect management">Read more <span aria-hidden="true">→</span></button>
+          <div class="art tickets" aria-hidden="true">
+            <div class="ticket"><strong>DEF-101</strong><span class="sev high">High</span><span>Retesting</span></div>
+            <div class="ticket"><strong>DEF-118</strong><span class="sev med">Medium</span><span>Closed</span></div>
+            <div class="ticket"><strong>DEF-126</strong><span class="sev low">Low</span><span>New</span></div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -228,6 +239,16 @@
       <li>Integrated automated suites with Jenkins pipelines for continuous testing and faster release validation.</li>
       <li>Used Maven for builds, dependencies and test execution.</li>
       <li>Collaborated on version-controlled automation projects in Git.</li>
+    </ul>
+    <form method="dialog"><button class="button">Close</button></form>
+  </dialog>
+  <dialog id="d-defect" aria-labelledby="t-defect">
+    <h2 id="t-defect">Defect management</h2>
+    <p>Salt Technologies and QualityKiosk Technologies</p>
+    <ul>
+      <li>Report defects in JIRA with clear reproduction steps, severity and priority.</li>
+      <li>Track each bug through the full lifecycle: logging, triage, fix, retesting and closure.</li>
+      <li>Work with developers and analysts on root-cause analysis and release validation.</li>
     </ul>
     <form method="dialog"><button class="button">Close</button></form>
   </dialog>
