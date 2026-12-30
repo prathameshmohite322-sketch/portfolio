@@ -33,7 +33,10 @@ a { color: inherit; text-underline-offset: .25em; }
 .button:disabled { opacity: .55; cursor: wait; }
 
 .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 2rem; padding-block: 2rem; }
-.logo { display: block; line-height: 0; }
+.logo { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; line-height: 1.15; }
+.logo-text { display: grid; gap: .1rem; }
+.logo-text strong { font-size: 1.02rem; font-weight: 700; color: var(--ink); letter-spacing: -.01em; }
+.logo-text small { font-size: .74rem; font-weight: 500; color: var(--green); letter-spacing: .01em; }
 nav { display: flex; flex-wrap: wrap; gap: .25rem clamp(1.1rem, 4vw, 2.75rem); }
 nav a { text-decoration: none; padding-block: .4rem; }
 nav a:hover { color: var(--green); text-decoration: underline; }
